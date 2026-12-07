@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Небольшой интерактивный сайт о татарской культуре, традициях, языке и искусстве.">
+  <title>Татарская культура — наследие и традиции</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="На главную">
+      <span class="brand-mark">❋</span>
+      <span>Татарская <b>культура</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#about">О культуре</a>
+      <a href="#traditions">Традиции</a>
+      <a href="#language">Язык</a>
+      <a href="#art">Искусство</a>
+      <a href="#quiz">Викторина</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">ТРАДИЦИИ · ИСТОРИЯ · НАСЛЕДИЕ</p>
+        <h1>Открой для себя<br><em>татарскую культуру</em></h1>
+        <p class="hero-lead">Путешествие в мир самобытных традиций, красивого языка, народного искусства и вкусов, которые объединяют поколения</p>
+        <a class="button button-dark" href="#about">Начать знакомство <span>↓</span></a>
+      </div>
+      <div class="hero-photo">
+        <img src="images/sabantuy-still-life.jpg" alt="Архитектура и купола мечети">
+        <div class="photo-note"><span>01 / 04</span><b>Культура, которая живет</b></div>
+      </div>
+      <div class="hero-ornament" aria-hidden="true">❧</div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">НЕСКОЛЬКО СЛОВ О ГЛАВНОМ</p>
+        <h2>Культура с <em>богатой историей</em></h2>
+      </div>
+      <div class="intro-text">
+        <p>Татарская культура складывалась на протяжении многих веков. В ней переплелись история, язык, семейные обычаи, музыка, ремесла и особое отношение к гостеприимству</p>
+        <p>Она продолжает развиваться и сегодня — в повседневной жизни, праздниках, литературе и творчестве</p>
+      </div>
+    </section>
+
+    <section class="topics section section-soft">
+      <div class="section-heading centered">
+        <p class="eyebrow">ИЗУЧАЙ И ОТКРЫВАЙ</p>
+        <h2>Путешествие по разделам</h2>
+        <p class="section-subtitle">Выбери тему, которая интересна именно тебе</p>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card" href="#traditions">
+          <div class="topic-icon">✿</div><span class="topic-number">01</span>
+          <h3>Традиции и кухня</h3><p>Праздники, обычаи, гостеприимство и национальные блюда</p><span class="card-link">Исследовать <b>↗</b></span>
+        </a>
+        <a class="topic-card" href="#language">
+          <div class="topic-icon">Ә</div><span class="topic-number">02</span>
+          <h3>Татарский язык</h3><p>Красивые слова, полезные выражения и особенности языка</p><span class="card-link">Исследовать <b>↗</b></span>
+        </a>
+        <a class="topic-card" href="#art">
+          <div class="topic-icon">❋</div><span class="topic-number">03</span>
+          <h3>Искусство и одежда</h3><p>Национальный костюм, орнаменты, музыка и танцы</p><span class="card-link">Исследовать <b>↗</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="feature section" id="traditions">
+      <div class="feature-image">
+        <img src="images/tea-still-life.jpg" alt="Традиционное праздничное угощение">
+        <span class="image-caption">Вкус и гостеприимство</span>
+      </div>
+      <div class="feature-copy">
+        <p class="eyebrow">РАЗДЕЛ 01 · ТРАДИЦИИ И КУХНЯ</p>
+        <h2>Тепло встреч<br>и щедрость <em>стола</em></h2>
+        <p>Гостеприимство занимает важное место в татарской культуре. Праздничные встречи часто сопровождаются чаепитием и угощениями, рецепты которых передаются в семьях из поколения в поколение</p>
+        <div class="fact-box"><span>✦ ИНТЕРЕСНЫЙ ФАКТ</span><p>Сабантуй — один из самых известных татарских народных праздников. Его традиционно связывают с завершением весенних полевых работ</p></div>
+      </div>
+    </section>
+
+    <section class="food section section-soft">
+      <div class="section-heading">
+        <p class="eyebrow">ВКУС ТРАДИЦИЙ</p>
+        <h2>Знакомые и любимые <em>угощения</em></h2>
+        <p class="section-subtitle">Нажми на карточку, чтобы узнать немного больше</p>
+      </div>
+      <div class="food-grid">
+        <button class="food-card" data-food="echpochmak">
+          <img src="images/echpochmak.jpg" alt="Выпечка">
+          <span class="food-card-text"><b>Эчпочмак</b><small>Пирожок треугольной формы</small></span><span class="plus">+</span>
+        </button>
+        <button class="food-card" data-food="chakchak">
+          <img src="images/chak-chak.jpg" alt="Сладкий десерт">
+          <span class="food-card-text"><b>Чак-чак</b><small>Сладость с медом</small></span><span class="plus">+</span>
+        </button>
+        <button class="food-card" data-food="kystyby">
+          <img src="images/kystyby.jpg" alt="Лепешки">
+          <span class="food-card-text"><b>Кыстыбый</b><small>Лепешка с начинкой</small></span><span class="plus">+</span>
+        </button>
+        <button class="food-card" data-food="gubadia">
+          <img src="images/gubadia.jpg" alt="Праздничный пирог">
+          <span class="food-card-text"><b>Губадия</b><small>Многослойный пирог</small></span><span class="plus">+</span>
+        </button>
+      </div>
+      <div class="food-detail" id="food-detail" aria-live="polite">
+        <span class="detail-label">ВЫБЕРИ БЛЮДО</span>
+        <p>Нажми на любую карточку — здесь появится краткое описание</p>
+      </div>
+    </section>
+
+    <section class="language section" id="language">
+      <div class="language-copy">
+        <p class="eyebrow">РАЗДЕЛ 02 · ТАТАРСКИЙ ЯЗЫК</p>
+        <h2>Язык — <em>душа народа</em></h2>
+        <p>Татарский язык относится к тюркской языковой семье. Он обладает богатой литературной традицией, выразительной звучностью и собственной историей письменности</p>
+        <p>Попробуй запомнить несколько простых слов и выражений</p>
+      </div>
+      <div class="word-game">
+        <div class="word-game-top"><span>МИНИ-СЛОВАРЬ</span><span>НАЖМИ НА КАРТОЧКУ ↻</span></div>
+        <div class="word-grid">
+          <button class="word-card" data-word="Исәнмесез!" data-translation="Здравствуйте!"><b>Исәнмесез!</b><small>Нажми, чтобы перевернуть</small></button>
+          <button class="word-card" data-word="Рәхмәт!" data-translation="Спасибо!"><b>Рәхмәт!</b><small>Нажми, чтобы перевернуть</small></button>
+          <button class="word-card" data-word="Дуслык" data-translation="Дружба"><b>Дуслык</b><small>Нажми, чтобы перевернуть</small></button>
+          <button class="word-card" data-word="Мәхәббәт" data-translation="Любовь"><b>Мәхәббәт</b><small>Нажми, чтобы перевернуть</small></button>
+        </div>
+        <p class="language-note">Небольшой шаг к знакомству с языком — выучи одно новое слово сегодня</p>
+      </div>
+    </section>
+
+    <section class="art section section-soft" id="art">
+      <div class="section-heading centered">
+        <p class="eyebrow">РАЗДЕЛ 03 · ИСКУССТВО И ОДЕЖДА</p>
+        <h2>Красота в <em>деталях</em></h2>
+        <p class="section-subtitle">Традиционные мотивы, в которых сохраняется память поколений</p>
+      </div>
+      <div class="art-layout">
+        <div class="art-photo"><img src="images/national-costumes.jpg" alt="Традиционная вышивка и орнамент"></div>
+        <div class="art-info">
+          <div class="art-item"><span>01</span><div><h3>Национальная одежда</h3><p>В традиционном костюме важны крой, материалы, украшения и головные уборы — например, тюбетейка и калфак</p></div></div>
+          <div class="art-item"><span>02</span><div><h3>Орнаменты и вышивка</h3><p>В татарском декоративном искусстве встречаются растительные мотивы, плавные линии и выразительные цветовые сочетания</p></div></div>
+          <div class="art-item"><span>03</span><div><h3>Музыка и танцы</h3><p>Народные песни, мелодии и танцевальные традиции помогают передавать настроение и характер культуры</p></div></div>
+        </div>
+      </div>
+      <div class="ornament-strip" aria-hidden="true"><span>❧ ✿ ❧ ✿ ❧</span></div>
+    </section>
+
+    <section class="quiz-section section" id="quiz">
+      <div class="quiz-intro">
+        <p class="eyebrow">ИНТЕРАКТИВНАЯ ЗОНА</p>
+        <h2>Проверь свои <em>знания</em></h2>
+        <p>Небольшая викторина поможет вспомнить, что ты узнал о татарской культуре</p>
+        <div class="quiz-decoration">❋</div>
+      </div>
+      <div class="quiz-box">
+        <div class="quiz-meta"><span id="quiz-progress">ВОПРОС 1 ИЗ 4</span><span id="quiz-count">0 / 4</span></div>
+        <div class="progress"><span id="progress-fill"></span></div>
+        <h3 id="question">Как называется известный татарский праздник окончания весенних полевых работ?</h3>
+        <div class="answers" id="answers">
+          <button class="answer" data-answer="0">Навруз</button>
+          <button class="answer" data-answer="1">Сабантуй</button>
+          <button class="answer" data-answer="2">Масленица</button>
+        </div>
+        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+        <div class="quiz-actions"><button class="button button-light" id="next-question" disabled>Следующий вопрос →</button></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-pattern" aria-hidden="true">❧ ❋ ❧</div>
+      <p class="eyebrow">ТРАДИЦИИ ПРОДОЛЖАЮТСЯ</p>
+      <h2>Культура, которую<br><em>важно сохранять</em></h2>
+      <p>Знакомство с культурой начинается с интереса — и продолжается в каждом новом открытии</p>
+      <a href="#home" class="button button-dark">Вернуться наверх ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">❋</span><span>Татарская <b>культура</b></span></a>
+    <p>Выполнено в рамках учебного проекта</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
